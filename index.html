@@ -57,7 +57,9 @@
       display:flex; align-items:center; justify-content:space-between; gap:12px;
       box-shadow:0 4px 14px rgba(45,55,35,.045);
     }
-    .product-name { font-size:1.12rem; line-height:1.35; }
+    .product-info { min-width:0; }
+    .product-name { display:block; font-size:1.12rem; line-height:1.35; }
+    .product-description { margin:7px 0 0; color:var(--muted); font: .9rem/1.45 Arial,sans-serif; }
     .price { white-space:nowrap; color:var(--green); font-weight:bold; font-size:1.18rem; }
     .contact-wrap { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; }
     .info {
@@ -106,15 +108,15 @@
       <h2 class="section-title">Наша продукция</h2>
       <p class="section-note">Актуальный ассортимент и цены</p>
       <div class="products">
-        <article class="card"><span class="product-name">Молоко коровье</span><span class="price">200 ₽</span></article>
-        <article class="card"><span class="product-name">Молоко козье</span><span class="price">200 ₽</span></article>
-        <article class="card"><span class="product-name">Сметана</span><span class="price">350 ₽</span></article>
-        <article class="card"><span class="product-name">Сыр</span><span class="price">1 500 ₽</span></article>
-        <article class="card"><span class="product-name">Творог</span><span class="price">350 ₽</span></article>
-        <article class="card"><span class="product-name">Масло топлёное домашнее</span><span class="price">6 000 ₽</span></article>
-        <article class="card"><span class="product-name">Масло топлёное из сливочного масла</span><span class="price">3 000 ₽</span></article>
-        <article class="card"><span class="product-name">Козий жир на пару</span><span class="price">200 ₽</span></article>
-        <article class="card"><span class="product-name">Домашнее масло, 1 кг</span><span class="price">1 500 ₽</span></article>
+        <article class="card"><div class="product-info"><span class="product-name">Молоко коровье</span><p class="product-description">Домашнее коровье молоко — для утреннего кофе, каш, выпечки и любимых семейных рецептов.</p></div><span class="price">200 ₽</span></article>
+        <article class="card"><div class="product-info"><span class="product-name">Молоко козье</span><p class="product-description">Козье молоко с характерным нежным вкусом. Подойдёт для напитков, каш и домашней кухни.</p></div><span class="price">200 ₽</span></article>
+        <article class="card"><div class="product-info"><span class="product-name">Сметана</span><p class="product-description">Нежная сметана — прекрасное дополнение к блинам, супам, сырникам и другим домашним блюдам.</p></div><span class="price">350 ₽</span></article>
+        <article class="card"><div class="product-info"><span class="product-name">Сыр</span><p class="product-description">Домашний сыр — аппетитное дополнение к завтраку, закускам и уютному семейному столу.</p></div><span class="price">1 500 ₽</span></article>
+        <article class="card"><div class="product-info"><span class="product-name">Творог</span><p class="product-description">Творог для сырников, запеканок, десертов или вкусного завтрака со сметаной и ягодами.</p></div><span class="price">350 ₽</span></article>
+        <article class="card"><div class="product-info"><span class="product-name">Масло топлёное домашнее</span><p class="product-description">Топлёное домашнее масло — для ароматной выпечки, каш и блюд с насыщенным сливочным вкусом.</p></div><span class="price">6 000 ₽</span></article>
+        <article class="card"><div class="product-info"><span class="product-name">Масло топлёное из сливочного масла</span><p class="product-description">Топлёное масло, приготовленное из сливочного масла. Подойдёт для жарки, гарниров и домашней выпечки.</p></div><span class="price">3 000 ₽</span></article>
+        <article class="card"><div class="product-info"><span class="product-name">Козий жир на пару</span><p class="product-description">Домашний козий жир, приготовленный на пару. Подробности и наличие можно уточнить у Лейлы.</p></div><span class="price">200 ₽</span></article>
+        <article class="card"><div class="product-info"><span class="product-name">Домашнее масло, 1 кг</span><p class="product-description">Домашнее масло — для бутербродов, каш, выпечки и приготовления любимых блюд.</p></div><span class="price">1 500 ₽</span></article>
       </div>
     </section>
 
