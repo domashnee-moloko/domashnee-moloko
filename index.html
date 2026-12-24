@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Домашняя молочная продукция Лейлы</title>
+<meta name="description" content="Домашняя молочная продукция Лейлы: молоко, сметана, творог, сыр, топлёное масло. Село Галашки, Ингушетия.">
+<style>
+:root{--gold:#f2c94c;--gold2:#c9971c;--dark:#063d27;--darker:#032114;--text:#f6e7b4}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Georgia,'Times New Roman',serif;color:var(--text);min-height:100vh;-webkit-font-smoothing:antialiased;
+  background:radial-gradient(ellipse at 50% 0%,rgba(40,170,100,.35),transparent 60%),
+    radial-gradient(ellipse at 90% 80%,rgba(242,201,76,.12),transparent 50%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23f2c94c' stroke-opacity='.13' stroke-width='1'%3E%3Cpath d='M60 10l10 25 25 10-25 10-10 25-10-25-25-10 25-10z'/%3E%3Ccircle cx='60' cy='60' r='4'/%3E%3C/g%3E%3C/svg%3E"),
+    linear-gradient(180deg,#0a5233,var(--dark) 35%,var(--darker))}
+a{color:inherit}
+section{padding:56px 20px;max-width:1000px;margin:0 auto;text-align:center}
+h1{font-size:clamp(2rem,7vw,3.4rem);line-height:1.15;margin-bottom:.4em}
+h2{font-size:clamp(1.6rem,5vw,2.3rem);margin-bottom:1em}
+.gold{background:linear-gradient(180deg,#fff3c4,#f4cf55 45%,#c9971c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.divider{color:var(--gold2);letter-spacing:.5em;margin:.6em 0 1em}
+.seller{font-size:1.2rem;color:#fbefc0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:1.2em;text-align:left}
+.card{background:rgba(2,26,17,.6);border:1px solid rgba(242,201,76,.5);border-radius:20px;padding:20px 22px;
+  display:flex;justify-content:space-between;align-items:center;gap:12px}
+.card h3{font-size:1.15rem;font-weight:normal;color:#fdf3cf;line-height:1.35}
+.price{font-weight:bold;color:var(--gold);font-size:1.15rem;white-space:nowrap}
+.box{background:rgba(2,26,17,.5);border:1px solid rgba(242,201,76,.4);border-radius:20px;padding:24px;line-height:1.7;text-align:left;max-width:640px;margin:0 auto}
+.box p+p{margin-top:.6em}
+.box a{color:var(--gold);text-decoration:none;font-size:1.1rem}
+.btn{display:inline-block;font-weight:bold;font-size:1.1rem;text-decoration:none;color:#2a1b00;
+  background:linear-gradient(135deg,#fff0b0,var(--gold) 45%,var(--gold2));
+  padding:.9em 2.2em;border-radius:60px;box-shadow:0 6px 18px rgba(0,0,0,.4);margin-top:.6em}
+.btn:active{transform:scale(.97)}
+footer{text-align:center;padding:28px 16px;font-size:.9rem;opacity:.7}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-top:1.2em;text-align:left}
+.step{background:rgba(2,26,17,.6);border:1px solid rgba(242,201,76,.5);border-radius:20px;padding:22px}
+.step .n{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;
+  background:linear-gradient(135deg,#fff0b0,#f2c94c 45%,#c9971c);color:#2a1b00;font-weight:bold;margin-bottom:10px}
+.step h3{font-size:1.1rem;font-weight:normal;color:#fdf3cf;line-height:1.35}
+.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:.6em}
+.btn.alt{background:none;color:var(--gold);box-shadow:inset 0 0 0 2px var(--gold2)}
+
+.moon{width:54px;height:auto;display:block;margin:0 auto .4em;filter:drop-shadow(0 0 6px rgba(242,201,76,.5))}
+.corner{position:fixed;width:clamp(70px,16vw,120px);pointer-events:none;opacity:.8;z-index:0}
+.c1{top:0;left:0}.c2{top:0;right:0;transform:scaleX(-1)}
+.c3{bottom:0;left:0;transform:scaleY(-1)}.c4{bottom:0;right:0;transform:scale(-1,-1)}
+.frame{position:fixed;inset:8px;border:1px solid rgba(201,151,28,.55);border-radius:22px;pointer-events:none;z-index:0}
+section,footer{position:relative;z-index:1}
+.card,.step,.box{box-shadow:0 0 0 4px rgba(2,26,17,.5),0 0 0 5px rgba(242,201,76,.25)}
+</style>
+</head>
+<body>
+<div class="frame"></div>
+<svg class="corner c1" viewBox="0 0 120 120"><g fill="none" stroke="#f2c94c" stroke-width="1.6" stroke-linecap="round"><path d="M4 4H90M4 4V90"/><path d="M14 14H60M14 14V60" opacity=".6"/><path d="M26 26c26 0 44 12 52 36M26 26c0 26 12 44 36 52"/><circle cx="26" cy="26" r="5" fill="#f2c94c"/><circle cx="96" cy="4" r="2.5" fill="#f2c94c"/><circle cx="4" cy="96" r="2.5" fill="#f2c94c"/></g></svg>
+<svg class="corner c2" viewBox="0 0 120 120"><g fill="none" stroke="#f2c94c" stroke-width="1.6" stroke-linecap="round"><path d="M4 4H90M4 4V90"/><path d="M14 14H60M14 14V60" opacity=".6"/><path d="M26 26c26 0 44 12 52 36M26 26c0 26 12 44 36 52"/><circle cx="26" cy="26" r="5" fill="#f2c94c"/></g></svg>
+<svg class="corner c3" viewBox="0 0 120 120"><g fill="none" stroke="#f2c94c" stroke-width="1.6" stroke-linecap="round"><path d="M4 4H90M4 4V90"/><path d="M26 26c26 0 44 12 52 36M26 26c0 26 12 44 36 52"/><circle cx="26" cy="26" r="5" fill="#f2c94c"/></g></svg>
+<svg class="corner c4" viewBox="0 0 120 120"><g fill="none" stroke="#f2c94c" stroke-width="1.6" stroke-linecap="round"><path d="M4 4H90M4 4V90"/><path d="M26 26c26 0 44 12 52 36M26 26c0 26 12 44 36 52"/><circle cx="26" cy="26" r="5" fill="#f2c94c"/></g></svg>
+
+<section class="rv">
+  <div class="divider">✦ ✦ ✦</div>
+  <svg class="moon" viewBox="0 0 60 40" aria-hidden="true"><path d="M34 4A18 18 0 1 0 34 36A16 16 0 0 1 34 4z" fill="#f2c94c"/><path d="M44 9l1.8 4.2 4.5.4-3.4 3 1 4.4-3.9-2.3-3.9 2.3 1-4.4-3.4-3 4.5-.4z" fill="#f2c94c"/></svg>
+  
+  <h1 class="gold">Домашняя молочная продукция Лейлы</h1>
+  <p class="seller">Продавец: Лейла</p>
+  <a class="btn" href="#products">Посмотреть ассортимент</a>
+</section>
+
+<section id="products" class="rv">
+  <h2 class="gold">Ассортимент и цены</h2>
+  <div class="grid">
+    <div class="card"><h3>Коровье молоко</h3><span class="price">200 ₽</span></div>
+    <div class="card"><h3>Козье молоко</h3><span class="price">200 ₽</span></div>
+    <div class="card"><h3>Сметана</h3><span class="price">350 ₽</span></div>
+    <div class="card"><h3>Сыр</h3><span class="price">1 500 ₽</span></div>
+    <div class="card"><h3>Творог</h3><span class="price">350 ₽</span></div>
+    <div class="card"><h3>Масло топлёное домашнее</h3><span class="price">6 000 ₽</span></div>
+    <div class="card"><h3>Масло топлёное из сливочного масла</h3><span class="price">3 000 ₽</span></div>
+    <div class="card"><h3>Козий жир на пару</h3><span class="price">200 ₽</span></div>
+    <div class="card"><h3>Домашнее масло (1 кг)</h3><span class="price">1 500 ₽</span></div>
+  </div>
+</section>
+
+<section class="rv">
+  <h2 class="gold">Места продажи</h2>
+  <div class="box">
+    <p>🛒 <b>Субботний рынок</b> — каждую субботу.</p>
+    <p>🛒 <b>Экажевский рынок</b> — каждое воскресенье.</p>
+  </div>
+</section>
+
+<section class="rv">
+  <svg class="moon" viewBox="0 0 60 40" aria-hidden="true"><path d="M34 4A18 18 0 1 0 34 36A16 16 0 0 1 34 4z" fill="#f2c94c"/><path d="M44 9l1.8 4.2 4.5.4-3.4 3 1 4.4-3.9-2.3-3.9 2.3 1-4.4-3.4-3 4.5-.4z" fill="#f2c94c"/></svg>
+  <h2 class="gold">Как заказать</h2>
+  <div class="steps">
+    <div class="step"><span class="n">1</span><h3>Выберите продукт из списка выше</h3></div>
+    <div class="step"><span class="n">2</span><h3>Напишите или позвоните Лейле</h3></div>
+    <div class="step"><span class="n">3</span><h3>Заберите на рынке или договоритесь о передаче</h3></div>
+  </div>
+</section>
+
+<section id="contacts" class="rv">
+  <svg class="moon" viewBox="0 0 60 40" aria-hidden="true"><path d="M34 4A18 18 0 1 0 34 36A16 16 0 0 1 34 4z" fill="#f2c94c"/><path d="M44 9l1.8 4.2 4.5.4-3.4 3 1 4.4-3.9-2.3-3.9 2.3 1-4.4-3.4-3 4.5-.4z" fill="#f2c94c"/></svg>
+  <h2 class="gold">Контакты</h2>
+  <div class="box">
+    <p><b>Имя:</b> Лейла</p>
+    <p><b>Телефон:</b> <a href="tel:+79289177278">8 928 917-72-78</a></p>
+    <p><b>Адрес:</b> Республика Ингушетия, село Галашки, улица Ленина, 23</p>
+  </div>
+  <div class="btns">
+    <a class="btn" href="tel:+79289177278">📞 Позвонить</a>
+    <a class="btn" href="https://wa.me/79289177278" target="_blank" rel="noopener">💬 WhatsApp</a>
+    <button class="btn alt" type="button" id="share">↗ Поделиться</button>
+  </div>
+</section>
+
+<footer>© 2026 Домашняя молочная продукция Лейлы</footer>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+const shareBtn=document.getElementById('share');
+shareBtn.addEventListener('click',async()=>{
+  const data={title:document.title,url:location.href};
+  try{
+    if(navigator.share){await navigator.share(data)}
+    else{await navigator.clipboard.writeText(location.href);shareBtn.textContent='✓ Ссылка скопирована'}
+  }catch(e){}
+});
+</script>
+</body>
+</html>
