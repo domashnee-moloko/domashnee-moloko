@@ -1,162 +1,88 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#173f2c">
-  <title>Домашние молочные продукты — Лейла</title>
-  <style>
-    :root {
-      --green: #194b34;
-      --green-2: #2f6848;
-      --cream: #fbf8ed;
-      --paper: #fffdf7;
-      --gold: #c59b50;
-      --ink: #26372c;
-      --muted: #6b756b;
-      --line: #e9e1cd;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0; color: var(--ink);
-      font-family: Georgia, "Times New Roman", serif;
-      background: var(--cream);
-    }
-    .topline { height: 7px; background: linear-gradient(90deg, var(--green), #78915b, var(--gold)); }
-    header {
-      padding: 22px 20px 18px; text-align: center;
-      background: var(--paper); border-bottom: 1px solid var(--line);
-    }
-    .ornament { color: var(--gold); letter-spacing: 8px; font-size: 20px; }
-    h1 { margin: 8px auto 5px; max-width: 760px; color: var(--green); font-size: clamp(2rem, 6vw, 3.6rem); line-height: 1.02; }
-    .subtitle { margin: 10px 0 0; color: var(--muted); font-size: 1.08rem; }
-    nav { display:flex; justify-content:center; flex-wrap:wrap; gap: 10px 26px; padding: 14px; background: var(--green); }
-    nav a { color:#fffdf5; text-decoration:none; font: 600 .95rem Arial,sans-serif; }
-    nav a:hover { color:#f0d59b; }
-    .hero {
-      min-height: 300px; display:grid; place-items:center; text-align:center; padding: 54px 20px;
-      background: radial-gradient(ellipse at center, rgba(255,253,247,.94), rgba(251,248,237,.78)),
-        repeating-linear-gradient(45deg, #e7dfc8 0 1px, transparent 1px 14px);
-    }
-    .hero-inner { max-width: 760px; }
-    .hero h2 { color:var(--green); font-size:clamp(1.7rem,4vw,2.6rem); margin:0 0 14px; }
-    .hero p { font-size:1.12rem; line-height:1.65; margin:0 auto 22px; }
-    .button {
-      display:inline-block; padding:13px 23px; border-radius:30px; background:var(--green);
-      color:white; text-decoration:none; font:600 1rem Arial,sans-serif; box-shadow:0 5px 15px #194b3422;
-    }
-    .button:hover { background:var(--green-2); }
-    main { width:min(1080px, calc(100% - 32px)); margin: 0 auto; }
-    section { padding: 48px 0; }
-    .section-title { text-align:center; color:var(--green); font-size:clamp(1.8rem,4vw,2.5rem); margin:0 0 9px; }
-    .section-note { text-align:center; color:var(--muted); margin:0 0 27px; font: .96rem Arial,sans-serif; }
-    .products { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:14px; }
-    .card {
-      background:var(--paper); border:1px solid var(--line); border-radius:15px; padding:20px;
-      display:flex; align-items:center; justify-content:space-between; gap:12px;
-      box-shadow:0 4px 14px rgba(45,55,35,.045);
-    }
-    .product-info { min-width:0; }
-    .product-name { display:block; font-size:1.12rem; line-height:1.35; }
-    .product-description { margin:7px 0 0; color:var(--muted); font: .9rem/1.45 Arial,sans-serif; }
-    .price { white-space:nowrap; color:var(--green); font-weight:bold; font-size:1.18rem; }
-    .contact-wrap { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; }
-    .info {
-      background:var(--paper); border:1px solid var(--line); border-radius:16px; padding:23px;
-      text-align:center;
-    }
-    .icon { font-size:1.8rem; }
-    .info h3 { color:var(--green); margin:9px 0; font-size:1.25rem; }
-    .info p { margin:6px 0; line-height:1.55; }
-    .info a { color:var(--green); font-weight:bold; text-decoration:none; }
-    .markets { background:#f1eedf; border-radius:18px; padding:25px; text-align:center; }
-    .markets p { margin:9px 0; font-size:1.08rem; }
-    footer { background:var(--green); color:#f8f5e9; text-align:center; padding:25px 16px; line-height:1.7; }
-    footer strong { color:#f0d59b; }
-    @media (max-width:520px) {
-      nav { gap:12px 17px; }
-      section { padding:36px 0; }
-      .card { padding:17px; }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Домашняя молочная продукция Лейлы</title>
+<meta name="description" content="Домашняя молочная продукция Лейлы: молоко, сметана, творог, сыр, топлёное масло. Село Галашки, Ингушетия.">
+<style>
+:root{--gold:#f2c94c;--gold2:#c9971c;--dark:#063d27;--darker:#032114;--text:#f6e7b4}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Georgia,'Times New Roman',serif;color:var(--text);
+  background:linear-gradient(180deg,#0a5233,var(--dark) 35%,var(--darker));min-height:100vh;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+section{padding:56px 20px;max-width:1000px;margin:0 auto;text-align:center}
+h1{font-size:clamp(2rem,7vw,3.4rem);line-height:1.15;margin-bottom:.4em}
+h2{font-size:clamp(1.6rem,5vw,2.3rem);margin-bottom:1em}
+.gold{background:linear-gradient(180deg,#fff3c4,#f4cf55 45%,#c9971c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.divider{color:var(--gold2);letter-spacing:.5em;margin:.6em 0 1em}
+.seller{font-size:1.2rem;color:#fbefc0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:1.2em;text-align:left}
+.card{background:rgba(2,26,17,.6);border:1px solid rgba(242,201,76,.5);border-radius:20px;padding:20px 22px;
+  display:flex;justify-content:space-between;align-items:center;gap:12px}
+.card h3{font-size:1.15rem;font-weight:normal;color:#fdf3cf;line-height:1.35}
+.price{font-weight:bold;color:var(--gold);font-size:1.15rem;white-space:nowrap}
+.box{background:rgba(2,26,17,.5);border:1px solid rgba(242,201,76,.4);border-radius:20px;padding:24px;line-height:1.7;text-align:left;max-width:640px;margin:0 auto}
+.box p+p{margin-top:.6em}
+.box a{color:var(--gold);text-decoration:none;font-size:1.1rem}
+.btn{display:inline-block;font-weight:bold;font-size:1.1rem;text-decoration:none;color:#2a1b00;
+  background:linear-gradient(135deg,#fff0b0,var(--gold) 45%,var(--gold2));
+  padding:.9em 2.2em;border-radius:60px;box-shadow:0 6px 18px rgba(0,0,0,.4);margin-top:.6em}
+.btn:active{transform:scale(.97)}
+footer{text-align:center;padding:28px 16px;font-size:.9rem;opacity:.7}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-  <div class="topline"></div>
-  <header>
-    <div class="ornament">✦ ❧ ♥ ❧ ✦</div>
-    <h1>Домашние молочные продукты</h1>
-    <p class="subtitle">Натуральные продукты от Лейлы</p>
-  </header>
 
-  <nav aria-label="Основная навигация">
-    <a href="#products">Продукция и цены</a>
-    <a href="#about">О нас</a>
-    <a href="#contacts">Контакты</a>
-  </nav>
+<section class="rv">
+  <div class="divider">✦ ✦ ✦</div>
+  <h1 class="gold">Домашняя молочная продукция Лейлы</h1>
+  <p class="seller">Продавец: Лейла</p>
+  <a class="btn" href="#products">Посмотреть ассортимент</a>
+</section>
 
-  <div class="hero">
-    <div class="hero-inner">
-      <h2>Вкус домашнего уюта</h2>
-      <p>Молочные продукты и домашнее масло.<br>Будем рады вашему заказу и визиту!</p>
-      <a class="button" href="tel:+79289177278">Позвонить Лейле</a>
-    </div>
+<section id="products" class="rv">
+  <h2 class="gold">Ассортимент и цены</h2>
+  <div class="grid">
+    <div class="card"><h3>Коровье молоко</h3><span class="price">200 ₽</span></div>
+    <div class="card"><h3>Козье молоко</h3><span class="price">200 ₽</span></div>
+    <div class="card"><h3>Сметана</h3><span class="price">350 ₽</span></div>
+    <div class="card"><h3>Сыр</h3><span class="price">1 500 ₽</span></div>
+    <div class="card"><h3>Творог</h3><span class="price">350 ₽</span></div>
+    <div class="card"><h3>Масло топлёное домашнее</h3><span class="price">6 000 ₽</span></div>
+    <div class="card"><h3>Масло топлёное из сливочного масла</h3><span class="price">3 000 ₽</span></div>
+    <div class="card"><h3>Козий жир на пару</h3><span class="price">200 ₽</span></div>
+    <div class="card"><h3>Домашнее масло (1 кг)</h3><span class="price">1 500 ₽</span></div>
   </div>
+</section>
 
-  <main>
-    <section id="products">
-      <h2 class="section-title">Наша продукция</h2>
-      <p class="section-note">Актуальный ассортимент и цены</p>
-      <div class="products">
-        <article class="card"><div class="product-info"><span class="product-name">Молоко коровье</span><p class="product-description">Домашнее коровье молоко — для утреннего кофе, каш, выпечки и любимых семейных рецептов.</p></div><span class="price">200 ₽</span></article>
-        <article class="card"><div class="product-info"><span class="product-name">Молоко козье</span><p class="product-description">Козье молоко с характерным нежным вкусом. Подойдёт для напитков, каш и домашней кухни.</p></div><span class="price">200 ₽</span></article>
-        <article class="card"><div class="product-info"><span class="product-name">Сметана</span><p class="product-description">Нежная сметана — прекрасное дополнение к блинам, супам, сырникам и другим домашним блюдам.</p></div><span class="price">350 ₽</span></article>
-        <article class="card"><div class="product-info"><span class="product-name">Сыр</span><p class="product-description">Домашний сыр — аппетитное дополнение к завтраку, закускам и уютному семейному столу.</p></div><span class="price">1 500 ₽</span></article>
-        <article class="card"><div class="product-info"><span class="product-name">Творог</span><p class="product-description">Творог для сырников, запеканок, десертов или вкусного завтрака со сметаной и ягодами.</p></div><span class="price">350 ₽</span></article>
-        <article class="card"><div class="product-info"><span class="product-name">Масло топлёное домашнее</span><p class="product-description">Топлёное домашнее масло — для ароматной выпечки, каш и блюд с насыщенным сливочным вкусом.</p></div><span class="price">6 000 ₽</span></article>
-        <article class="card"><div class="product-info"><span class="product-name">Масло топлёное из сливочного масла</span><p class="product-description">Топлёное масло, приготовленное из сливочного масла. Подойдёт для жарки, гарниров и домашней выпечки.</p></div><span class="price">3 000 ₽</span></article>
-        <article class="card"><div class="product-info"><span class="product-name">Козий жир на пару</span><p class="product-description">Домашний козий жир, приготовленный на пару. Подробности и наличие можно уточнить у Лейлы.</p></div><span class="price">200 ₽</span></article>
-        <article class="card"><div class="product-info"><span class="product-name">Домашнее масло, 1 кг</span><p class="product-description">Домашнее масло — для бутербродов, каш, выпечки и приготовления любимых блюд.</p></div><span class="price">1 500 ₽</span></article>
-      </div>
-    </section>
+<section class="rv">
+  <h2 class="gold">Места продажи</h2>
+  <div class="box">
+    <p>🛒 <b>Субботний рынок</b> — каждую субботу.</p>
+    <p>🛒 <b>Экажевский рынок</b> — каждое воскресенье.</p>
+  </div>
+</section>
 
-    <section id="about">
-      <h2 class="section-title">Где нас найти</h2>
-      <p class="section-note">Приходите за домашними молочными продуктами</p>
-      <div class="markets">
-        <p>🧺 <strong>Суббота</strong> — субботний рынок</p>
-        <p>🧺 <strong>Воскресенье</strong> — Экажевский рынок</p>
-      </div>
-    </section>
+<section id="contacts" class="rv">
+  <h2 class="gold">Контакты</h2>
+  <div class="box">
+    <p><b>Имя:</b> Лейла</p>
+    <p><b>Телефон:</b> <a href="tel:+79289177278">8 928 917-72-78</a></p>
+    <p><b>Адрес:</b> Республика Ингушетия, село Галашки, улица Ленина, 23</p>
+  </div>
+  <a class="btn" href="tel:+79289177278">📞 Позвонить</a>
+</section>
 
-    <section id="contacts">
-      <h2 class="section-title">Контакты</h2>
-      <p class="section-note">Свяжитесь с Лейлой</p>
-      <div class="contact-wrap">
-        <div class="info">
-          <div class="icon">📍</div>
-          <h3>Адрес</h3>
-          <p>с. Галашки,<br>ул. Ленина, 23</p>
-        </div>
-        <div class="info">
-          <div class="icon">☎</div>
-          <h3>Телефон</h3>
-          <p><a href="tel:+79289177278">8 928 917-72-78</a></p>
-          <p><a class="button" href="tel:+79289177278">Позвонить</a></p>
-        </div>
-        <div class="info">
-          <div class="icon">🌿</div>
-          <h3>Продавец</h3>
-          <p>Лейла</p>
-          <p>Домашние молочные продукты</p>
-        </div>
-      </div>
-    </section>
-  </main>
+<footer>© 2026 Домашняя молочная продукция Лейлы</footer>
 
-  <footer>
-    <strong>Домашние молочные продукты — Лейла</strong><br>
-    с. Галашки, ул. Ленина, 23 · 8 928 917-72-78
-  </footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
 </body>
 </html>
