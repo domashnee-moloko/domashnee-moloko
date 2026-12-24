@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Домашняя молочная продукция Лейлы</title>
+<meta name="description" content="Домашняя молочная продукция Лейлы: молоко, сметана, творог, сыр, топлёное масло. Село Галашки, Ингушетия.">
+<style>
+:root{--gold:#f2c94c;--gold2:#c9971c;--dark:#063d27;--darker:#032114;--text:#f6e7b4}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Georgia,'Times New Roman',serif;color:var(--text);
+  background:linear-gradient(180deg,#0a5233,var(--dark) 35%,var(--darker));min-height:100vh;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+section{padding:56px 20px;max-width:1000px;margin:0 auto;text-align:center}
+h1{font-size:clamp(2rem,7vw,3.4rem);line-height:1.15;margin-bottom:.4em}
+h2{font-size:clamp(1.6rem,5vw,2.3rem);margin-bottom:1em}
+.gold{background:linear-gradient(180deg,#fff3c4,#f4cf55 45%,#c9971c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.divider{color:var(--gold2);letter-spacing:.5em;margin:.6em 0 1em}
+.seller{font-size:1.2rem;color:#fbefc0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:1.2em;text-align:left}
+.card{background:rgba(2,26,17,.6);border:1px solid rgba(242,201,76,.5);border-radius:20px;padding:20px 22px;
+  display:flex;justify-content:space-between;align-items:center;gap:12px}
+.card h3{font-size:1.15rem;font-weight:normal;color:#fdf3cf;line-height:1.35}
+.price{font-weight:bold;color:var(--gold);font-size:1.15rem;white-space:nowrap}
+.box{background:rgba(2,26,17,.5);border:1px solid rgba(242,201,76,.4);border-radius:20px;padding:24px;line-height:1.7;text-align:left;max-width:640px;margin:0 auto}
+.box p+p{margin-top:.6em}
+.box a{color:var(--gold);text-decoration:none;font-size:1.1rem}
+.btn{display:inline-block;font-weight:bold;font-size:1.1rem;text-decoration:none;color:#2a1b00;
+  background:linear-gradient(135deg,#fff0b0,var(--gold) 45%,var(--gold2));
+  padding:.9em 2.2em;border-radius:60px;box-shadow:0 6px 18px rgba(0,0,0,.4);margin-top:.6em}
+.btn:active{transform:scale(.97)}
+footer{text-align:center;padding:28px 16px;font-size:.9rem;opacity:.7}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<section class="rv">
+  <div class="divider">✦ ✦ ✦</div>
+  <h1 class="gold">Домашняя молочная продукция Лейлы</h1>
+  <p class="seller">Продавец: Лейла</p>
+  <a class="btn" href="#products">Посмотреть ассортимент</a>
+</section>
+
+<section id="products" class="rv">
+  <h2 class="gold">Ассортимент и цены</h2>
+  <div class="grid">
+    <div class="card"><h3>Коровье молоко</h3><span class="price">200 ₽</span></div>
+    <div class="card"><h3>Козье молоко</h3><span class="price">200 ₽</span></div>
+    <div class="card"><h3>Сметана</h3><span class="price">350 ₽</span></div>
+    <div class="card"><h3>Сыр</h3><span class="price">1 500 ₽</span></div>
+    <div class="card"><h3>Творог</h3><span class="price">350 ₽</span></div>
+    <div class="card"><h3>Масло топлёное домашнее</h3><span class="price">6 000 ₽</span></div>
+    <div class="card"><h3>Масло топлёное из сливочного масла</h3><span class="price">3 000 ₽</span></div>
+    <div class="card"><h3>Козий жир на пару</h3><span class="price">200 ₽</span></div>
+    <div class="card"><h3>Домашнее масло (1 кг)</h3><span class="price">1 500 ₽</span></div>
+  </div>
+</section>
+
+<section class="rv">
+  <h2 class="gold">Места продажи</h2>
+  <div class="box">
+    <p>🛒 <b>Субботний рынок</b> — каждую субботу.</p>
+    <p>🛒 <b>Экажевский рынок</b> — каждое воскресенье.</p>
+  </div>
+</section>
+
+<section id="contacts" class="rv">
+  <h2 class="gold">Контакты</h2>
+  <div class="box">
+    <p><b>Имя:</b> Лейла</p>
+    <p><b>Телефон:</b> <a href="tel:+79289177278">8 928 917-72-78</a></p>
+    <p><b>Адрес:</b> Республика Ингушетия, село Галашки, улица Ленина, 23</p>
+  </div>
+  <a class="btn" href="tel:+79289177278">📞 Позвонить</a>
+</section>
+
+<footer>© 2026 Домашняя молочная продукция Лейлы</footer>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
